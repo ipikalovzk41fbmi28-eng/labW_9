@@ -1,0 +1,35 @@
+.projects-page-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 40px);
+}
+
+.filter-panel {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.search-input, .filter-select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 20px;
+}
+
+@media (max-width: 480px) {
+  .filter-panel {
+    flex-direction: column;
+  }
+}
